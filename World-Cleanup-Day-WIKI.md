@@ -1,4 +1,4 @@
-![World Cleanup Day](https://s3.eu-central-1.amazonaws.com/lets-do-it-world/letsdoitworld-logo.jpg)
+![World Cleanup Day](https://s3.eu-central-1.amazonaws.com/letsdoitworld-gfx/world-cleanup-day.svg)
 
 Welcome to the World Cleanup Day - Mobile App and Platform wiki!
 

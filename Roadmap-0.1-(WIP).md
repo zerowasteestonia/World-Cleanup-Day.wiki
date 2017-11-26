@@ -10,6 +10,10 @@ Hello world
 - 2.1 Baby Sloth
 -- 
 
+# Questions
+- What type of auth should the WCD API allow?
+- What are the Google API limits?
+
 # Stuff We Want To Build
 
 ## 1st Priority

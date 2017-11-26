@@ -2,17 +2,18 @@ Hello world
 
 -
 
-
-
 # Version History
 
 - 1.0 Romanian Lynx
 - 2.0 Lazy Unicorn
 -- Add Teams (MPV)
+- 2.1 Baby Sloth
+-- 
 
 # Stuff We Want To Build
 
 ## 1st Priority
+- Create a Beta Channel to merge PRs into pre-release versions more quickly
 - Offline mode, support basic functionality w/o Internet connection and sync data back to cloud when Internet is available.
 - Web App for phone not running Android or iOS / are running a modified unsupported version of Android
 - Documentation and step-to-step guide how to do private deployment for countries that need to host their own data

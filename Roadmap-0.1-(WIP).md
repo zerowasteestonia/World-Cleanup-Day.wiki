@@ -6,13 +6,15 @@
 
 # Upcoming Versions
 * 2.1 Baby Sloth
-* 3.0 Victorious Rabbit
+* 2.5 Victorious Rabbit
+* 3.0 Unnamed Animal
 * * Create Events? (May 2018)
 
 # Stuff We Want To Build
 
 ## 1st Priority
 * Publish Translations
+* Share Functionality
 * Create a Beta Channel to merge PRs into pre-release versions more quickly
 * Offline mode, support basic functionality w/o Internet connection and sync data back to cloud when Internet is available.
 * Web App for phone not running Android or iOS / are running a modified unsupported version of Android

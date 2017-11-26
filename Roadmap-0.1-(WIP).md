@@ -21,6 +21,7 @@
 * Offline mode, support basic functionality w/o Internet connection and sync data back to cloud when Internet is available.
 * Web App for phone not running Android or iOS / are running a modified unsupported version of Android
 * Documentation and step-to-step guide how to do private deployment for countries that need to host their own data
+* Status Page - to show services are online - or when there's downtime, update the users with the current status and ETA for fix.
 
 ## 2nd Priority
 * Improve teams feature to support team-creation / more

@@ -2,7 +2,7 @@
 
 * 1.0 Romanian Lynx
 * 2.0 Lazy Unicorn
-** Add Teams (MPV)
+* * Add Teams (MPV)
 
 # Upcoming Versions
 * 2.1 Baby Sloth

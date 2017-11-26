@@ -13,6 +13,7 @@ Hello world
 # Stuff We Want To Build
 
 ## 1st Priority
+- Translations
 - Create a Beta Channel to merge PRs into pre-release versions more quickly
 - Offline mode, support basic functionality w/o Internet connection and sync data back to cloud when Internet is available.
 - Web App for phone not running Android or iOS / are running a modified unsupported version of Android

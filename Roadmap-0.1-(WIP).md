@@ -6,6 +6,8 @@
 
 # Upcoming Versions
 * 2.1 Baby Sloth
+* * Translations
+* * UX Improvements 
 * 2.5 Victorious Rabbit
 * 3.0 Unnamed Animal
 * * Create Events? (May 2018)

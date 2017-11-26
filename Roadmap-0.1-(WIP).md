@@ -6,7 +6,7 @@
 
 # Upcoming Versions
 * 2.1 Baby Sloth
-* 3.0 Unnamed Animal
+* 3.0 Victorious Rabbit
 * * Create Events? (May 2018)
 
 # Stuff We Want To Build

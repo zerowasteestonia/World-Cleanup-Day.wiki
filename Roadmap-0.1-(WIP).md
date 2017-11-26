@@ -1,15 +1,13 @@
-Hello world
-
--
-
 # Version History
 
 * 1.0 Romanian Lynx
 * 2.0 Lazy Unicorn
-** Add Teams (MPV)
+- Add Teams (MPV)
+
+# Upcoming Versions
 * 2.1 Baby Sloth
 * 3.0 Unnamed Animal
-** Create Events? (May 2018)
+- Create Events? (May 2018)
 
 # Questions
 * What type of auth should the WCD API allow?

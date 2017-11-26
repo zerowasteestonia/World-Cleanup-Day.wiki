@@ -2,16 +2,12 @@
 
 * 1.0 Romanian Lynx
 * 2.0 Lazy Unicorn
-- Add Teams (MPV)
+* * Add Teams (MPV)
 
 # Upcoming Versions
 * 2.1 Baby Sloth
 * 3.0 Unnamed Animal
-- Create Events? (May 2018)
-
-# Questions
-* What type of auth should the WCD API allow?
-* What are the Google API limits?
+* * Create Events? (May 2018)
 
 # Stuff We Want To Build
 
@@ -30,3 +26,6 @@
 ## 3rd Priority
 * AI / machine learning for trash / material / brand recognition
 
+# Questions
+* What type of auth should the WCD API allow?
+* What are the Google API limits?
